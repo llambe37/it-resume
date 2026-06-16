@@ -1,23 +1,53 @@
-# Luciana Lambert
+**Luciana Lambert**
+---
 
-IT resume and certification portfolio with systems support, project coordination, technical documentation, Portuguese fluency, advanced Spanish, and remote technology work.
+Bachelor of Science in Information Technology student at Western Governors University (WGU).
 
-## Certifications
+IT resume and certification portfolio with experience in technical support, user assistance, troubleshooting, technical documentation, remote work, and multilingual communication.
 
-- Google IT Support Professional Certificate
-- ITIL 4 Foundation
+**Education**
+---
 
-## Technical Areas
+Western Governors University (WGU)
 
-- Systems support
-- Technical documentation
-- Project coordination
-- Remote technology work
-- Account access and user support
-- Software troubleshooting
+Bachelor of Science in Information Technology (In Progress)
 
-## Languages
+**Certifications**
+---
 
-- Portuguese: fluent
-- Spanish: advanced
-- English: fluent
+* ITIL® 4 Foundation
+* Google IT Support Professional Certificate
+
+**Projects**
+---
+
+* AI-Assisted Tier 1 IT Support Troubleshooting
+* Deloitte Australia Data Analytics Job Simulation (Forage)
+
+**Languages**
+---
+
+* Portuguese (Native)
+* English (Fluent)
+* Spanish (Fluent)
+
+**Technical Skills**
+---
+
+* Windows
+* macOS
+* Microsoft Office
+* Google Workspace
+* Account Access Support
+* Password Resets
+* Software Installation
+* Device Troubleshooting
+* Remote Support
+* Ticketing Systems
+* Mobile Device Support
+* Basic Networking
+
+
+* Deloitte Australia Data Analytics Job Simulation (Forage)
+
+Bachelor of Science in Information Technology (In Progress)
